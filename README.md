@@ -1,6 +1,5 @@
 ## abt
 
-- ts shi is a fork of https://github.com/aiko-chan-ai/discord.js-selfbot-v13, ts nigga despreciated that 🤣🤣🤣
 - discord api v10 support, not v9
 
 
@@ -36,9 +35,3 @@ client.login('token');
 ```
 
 
-## contributing
-
-- original lib: https://github.com/discordjs/discord.js
-- forked from: https://github.com/aiko-chan-ai/discord.js-selfbot-v13 (despreciated) 
-
-@nosschi :3
